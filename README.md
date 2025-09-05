@@ -1,0 +1,2 @@
+# Killbloxburg
+Auto afk
